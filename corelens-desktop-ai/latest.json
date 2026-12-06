@@ -1,19 +1,19 @@
 {
-  "version": "2.24.3",
-  "notes": "The same as 2.24.1 and 2.24.2 for anyone using Corelens: one more release\ncheck now tests what is promised rather than a timing, so the installers\ncould be built. The Windows fix of 2.24.1 is included.\n",
-  "pub_date": "2026-12-06T00:12:49Z",
+  "version": "2.24.4",
+  "notes": "Drawing a link between two devices shows the line again while you drag it.\n\n**Fixed**\n- **The link being drawn is visible.** In 2.24.0 to 2.24.3 the line that follows\n  the pointer from one device to another was not painted until the link was\n  made, so it looked as if nothing was happening. It shows again from the\n  moment the drag starts.\n",
+  "pub_date": "2026-12-06T04:25:26Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWXh1NWl1akZnSzNSNUJlQzgxblVJNmYrS3o3azZteUJDOWhQOTJWS21RRWI1VnBucmpXaUNsU25IaTR6OU0ybTdLNkl6S1FGeDl5YzdOeXRQZGdtcGh3YW9mQWw5dkFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTE1NjYyCWZpbGU6Q29yZWxlbnMgRGVza3RvcCBBSV8yLjI0LjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMjQuMwpkck5XR3RncEJtNzIwQ3d4MjNJRXlGQ002SkU4Y3hGQWplcUFISHNhZjI0ZzVXRGJxRlcwN0k2MFBVclpabWY5bHNwQ3NuT0NIYzlRMHZReE1hOVRBdz09Cg==",
-      "url": "https://api.github.com/repos/Ritaj-LLC/corelens-desktop-ai-installers/releases/assets/838784720"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWXh1NWl1akZnSzl2dzd6ZGVubHBBMlJOd01pVWFSV0dXTDI5SS92aXl2MmZGVFA5WmNJRzNVYjlGT2RnVmNDQmRBdEQxMCt0MmI3L0JVSXJiU0lXMzU2MzFEMGtPU1FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTMwNjIzCWZpbGU6Q29yZWxlbnMgRGVza3RvcCBBSV8yLjI0LjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMjQuNApyRGh0WHkvMWV1YnBDSzBpVFVQYTk4ZlRyVGVkT1ZQeWcwUXdwelZkVHdYek91dXl3MHRqUXJ4N2V6STB6b2RvcE96Y0VodGhRWHNXYzZ0amVSTThEdz09Cg==",
+      "url": "https://api.github.com/repos/Ritaj-LLC/corelens-desktop-ai-installers/releases/assets/839469468"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWXh1NWl1akZnSzQwcyt3ekN3emRScklweE83WVQ0M0IxQ0F3eWoxaWNIaDVDSm9Sc2FDYnVBNnZTVm1yckFYQ01NdThJRDRhMEp3QkdlRGxubnNmbkVOTEYrNENUTkFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTE1NDU4CWZpbGU6Q29yZWxlbnMgRGVza3RvcCBBSS5hcHAudGFyLmd6CXZlcnNpb246Mi4yNC4zCnUrUWNWRzVBUUVFSUVKOU11N1RSQm1DbW9OeUVrTnBxRmZoTy9aV0l1KzJ6UE9UVGo4ZWlQU1NPRWtTdkM4cGgvdW1wbVN4TEpGSGRKeXlBN2pKZ0JBPT0K",
-      "url": "https://api.github.com/repos/Ritaj-LLC/corelens-desktop-ai-installers/releases/assets/838784891"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWXh1NWl1akZnS3hsaXFCUDh1TXA5WTVnQ1Y5bDJNbzFlMFZEcllBdUVMWlNwVmY4aWNWd2ZVT2dJQlkreWdDWFhCVHhKMXBoUG9iME1DOGNUMDdUMUxQVS9qVG1PZlFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTMwNTIwCWZpbGU6Q29yZWxlbnMgRGVza3RvcCBBSS5hcHAudGFyLmd6CXZlcnNpb246Mi4yNC40Cm8xRWIybDU1bjdFWHppYVpjY2d5STBZRTM3L3JtNzVRWVVOeUN4VDFWNkVBN2hYTGdIMTRZQW0vc1hPODJ0VHh3Q0l2c0g2ZjA2YnVQUERQQWJUb0JRPT0K",
+      "url": "https://api.github.com/repos/Ritaj-LLC/corelens-desktop-ai-installers/releases/assets/839469660"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWXh1NWl1akZnSzQwcyt3ekN3emRScklweE83WVQ0M0IxQ0F3eWoxaWNIaDVDSm9Sc2FDYnVBNnZTVm1yckFYQ01NdThJRDRhMEp3QkdlRGxubnNmbkVOTEYrNENUTkFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTE1NDU4CWZpbGU6Q29yZWxlbnMgRGVza3RvcCBBSS5hcHAudGFyLmd6CXZlcnNpb246Mi4yNC4zCnUrUWNWRzVBUUVFSUVKOU11N1RSQm1DbW9OeUVrTnBxRmZoTy9aV0l1KzJ6UE9UVGo4ZWlQU1NPRWtTdkM4cGgvdW1wbVN4TEpGSGRKeXlBN2pKZ0JBPT0K",
-      "url": "https://api.github.com/repos/Ritaj-LLC/corelens-desktop-ai-installers/releases/assets/838784891"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWXh1NWl1akZnS3hsaXFCUDh1TXA5WTVnQ1Y5bDJNbzFlMFZEcllBdUVMWlNwVmY4aWNWd2ZVT2dJQlkreWdDWFhCVHhKMXBoUG9iME1DOGNUMDdUMUxQVS9qVG1PZlFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTMwNTIwCWZpbGU6Q29yZWxlbnMgRGVza3RvcCBBSS5hcHAudGFyLmd6CXZlcnNpb246Mi4yNC40Cm8xRWIybDU1bjdFWHppYVpjY2d5STBZRTM3L3JtNzVRWVVOeUN4VDFWNkVBN2hYTGdIMTRZQW0vc1hPODJ0VHh3Q0l2c0g2ZjA2YnVQUERQQWJUb0JRPT0K",
+      "url": "https://api.github.com/repos/Ritaj-LLC/corelens-desktop-ai-installers/releases/assets/839469660"
     }
   }
 }
