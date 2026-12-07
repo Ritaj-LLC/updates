@@ -1,19 +1,19 @@
 {
-  "version": "2.24.6",
-  "notes": "The Rust session engine can now be turned on from Settings.\n\n**Changed**\n- **Settings → Session engines always shows.** In 2.24.5 the page appeared\n  only when Corelens was started in a particular way, so there was nothing to\n  find. At its top is \"Let me use the Rust session engine\", off by default\n  and kept for this computer; it applies from the next collection, with no\n  restart.\n- **With it on,** each kind of device can be given the Python collector or\n  the Rust session engine, and the Collect panel offers \"Compare the two\n  session engines on this run\".\n- **With it off,** every kind of device uses the Python collector, as before.\n",
-  "pub_date": "2026-12-07T01:05:30Z",
+  "version": "2.24.7",
+  "notes": "Settings opens one section at a time, the project list marks only what you\nchose, and a drag leaves nothing behind on the diagram.\n\n**Changed**\n- **Settings shows one section at a time.** Choose a section in the list and\n  only that section is shown, instead of one long page. The section you\n  chose last is remembered on this computer, and buttons elsewhere that lead\n  to Settings (the licence, updates, AI) open the right section.\n- **The project screen's list marks only what you chose.** One selected\n  style, the same as in Settings, on the item actually chosen in each group.\n\n**Fixed**\n- **Alignment guides no longer stay on the diagram after a drag.** A device\n  lined up with a row and spaced from it at the same time could leave its\n  guide lines behind.\n- **Other things a drag left behind are cleared too:** a selected device's\n  outline left where the device had been, and a selection box left after a\n  press was cancelled or the window lost focus.\n",
+  "pub_date": "2026-12-07T07:10:28Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWXh1NWl1akZnSzRia3pmd0JnMXE4WG5JT1JJbEQxazYzZVZrRDl0a0E4VW9vc2REZ0ZBL3NPYWQvWmFaMnQyOGx0S1J6Z0NsVWZIU3NseGQzSlZURWkzVlExMWFZMmc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjAzMzcxCWZpbGU6Q29yZWxlbnMgRGVza3RvcCBBSV8yLjI0LjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMjQuNgpwcnlud05xRVBma2pnSmxRZE5PWXhvSlpaTkdVSHNHbzUxOHZpd3lXZlNIbnhYMjBoYlZFVkthS0VKY3pWOTB2MWxEUkJzUjBQcS96azA2S3lwRDVCZz09Cg==",
-      "url": "https://api.github.com/repos/Ritaj-LLC/corelens-desktop-ai-installers/releases/assets/843285408"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWXh1NWl1akZnSzI5Qk9IaE9JdDQvSE9iQkU0U0hwRlByRWZwMnE2NVFpWVRidlllRzZmQmlPeUlxMDlKK1pCdXhYSUhUSmVZQ0JVSG5VbU9LVjBhazQ1UGd2K29NaWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI1NTcxCWZpbGU6Q29yZWxlbnMgRGVza3RvcCBBSV8yLjI0LjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMjQuNwptaG0xRGFUMHRQMk45QldjUnNsN3hEQ0hwUDU0cGkwU0JidnJJd1h3czVVcDUxWWduUzNLTm9XTklpRTl4NmxXN2U3UjlPNzdYUE0vVFRKaHNvcmRCQT09Cg==",
+      "url": "https://api.github.com/repos/Ritaj-LLC/corelens-desktop-ai-installers/releases/assets/844349860"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWXh1NWl1akZnSzFaY2FJU1ZFb0lQdC9Ocy9vNDZVbXdYSy9URkVBZjBJUXE3ZW9FWXd1ejRXeDBrdUVaUFV1TDRDc09Wa1B4V0lWaUxZS1U0cDRMRURMa1p4ZzB4Mnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjA1MzkwCWZpbGU6Q29yZWxlbnMgRGVza3RvcCBBSS5hcHAudGFyLmd6CXZlcnNpb246Mi4yNC42CkdXREt4KzA0N09KTEp4S2F4N1UwZXBJSHE1Z2Zha1p5MUREVStTWEVlSTB2YUl5bDM2WnNCdUtwRGJxZHlrM29FWmxJNzQrS2pBa1EvdUVvWFpRbUR3PT0K",
-      "url": "https://api.github.com/repos/Ritaj-LLC/corelens-desktop-ai-installers/releases/assets/843285617"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWXh1NWl1akZnS3k1MkxDNXJleUF3SDNaU1I2VTNwRUNkZFNaSEdxWXpoMmVXUGRMWkRTd0M0WGxSK0FieVdXV09CMXZyYzdaZ3hhb1RpRDNrQTZmUENLL3h3ZkJFNlE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI3MzAyCWZpbGU6Q29yZWxlbnMgRGVza3RvcCBBSS5hcHAudGFyLmd6CXZlcnNpb246Mi4yNC43CnFvdFIvOVJRdi8zNTB6dElqbm9PMXVlN0R3dThDcnUxZkVYeHdZLy9kSnBxakNVR0N4ZStLWlorUnhCdzVFdlZMWnFZcUJhNkczNk5PalU4UEdMTUJBPT0K",
+      "url": "https://api.github.com/repos/Ritaj-LLC/corelens-desktop-ai-installers/releases/assets/844350024"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWXh1NWl1akZnSzFaY2FJU1ZFb0lQdC9Ocy9vNDZVbXdYSy9URkVBZjBJUXE3ZW9FWXd1ejRXeDBrdUVaUFV1TDRDc09Wa1B4V0lWaUxZS1U0cDRMRURMa1p4ZzB4Mnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjA1MzkwCWZpbGU6Q29yZWxlbnMgRGVza3RvcCBBSS5hcHAudGFyLmd6CXZlcnNpb246Mi4yNC42CkdXREt4KzA0N09KTEp4S2F4N1UwZXBJSHE1Z2Zha1p5MUREVStTWEVlSTB2YUl5bDM2WnNCdUtwRGJxZHlrM29FWmxJNzQrS2pBa1EvdUVvWFpRbUR3PT0K",
-      "url": "https://api.github.com/repos/Ritaj-LLC/corelens-desktop-ai-installers/releases/assets/843285617"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWXh1NWl1akZnS3k1MkxDNXJleUF3SDNaU1I2VTNwRUNkZFNaSEdxWXpoMmVXUGRMWkRTd0M0WGxSK0FieVdXV09CMXZyYzdaZ3hhb1RpRDNrQTZmUENLL3h3ZkJFNlE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI3MzAyCWZpbGU6Q29yZWxlbnMgRGVza3RvcCBBSS5hcHAudGFyLmd6CXZlcnNpb246Mi4yNC43CnFvdFIvOVJRdi8zNTB6dElqbm9PMXVlN0R3dThDcnUxZkVYeHdZLy9kSnBxakNVR0N4ZStLWlorUnhCdzVFdlZMWnFZcUJhNkczNk5PalU4UEdMTUJBPT0K",
+      "url": "https://api.github.com/repos/Ritaj-LLC/corelens-desktop-ai-installers/releases/assets/844350024"
     }
   }
 }
