@@ -1,19 +1,19 @@
 {
-  "version": "2.30.8",
-  "notes": "Project names easier to read.\n\n**Changed**\n- **Project names on the project screen are larger.** Each project's and\n  folder's name is now set in a larger size than its details, so the list\n  is easier to scan.\n",
-  "pub_date": "2026-12-19T03:30:55Z",
+  "version": "2.30.9",
+  "notes": "View only after the trial or the licence ends, and a switch for the Ask AI\nbutton.\n\n**Added**\n- **The floating Ask AI button can be hidden**, under Settings, Display. The\n  chat still opens with Ctrl+Shift+A and from Ask AI on a device, a link or a\n  finding.\n\n**Changed**\n- **When the trial or the licence ends, projects can be opened and looked at,\n  and nothing else.** Editing, saving, checks, sweeps, terminals and other\n  device logins, exports, reports and printing now wait for a licence, as\n  collection, the assistant and device changes already did. A banner over the\n  project says so. Work not yet saved is saved first, then running checks,\n  sweeps and terminal sessions are ended. Nothing is hidden or deleted, and\n  loading a licence brings everything back at once.\n- **Undoing a change already made to a device still works** without a licence.\n- **Sections 4 and 11 of the licence agreement** say the same.\n\n**Fixed**\n- A licence file that cannot be read for a moment while Corelens runs is read\n  again before anything is stopped.\n",
+  "pub_date": "2026-12-21T15:52:01Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWXh1NWl1akZnSzVpZVFPb2RoWDR2U3hGTXNONm5IT1VmUFg0Y3UvYis2WXRVQUhRTnBYR1VBSmNtcVlGZVc3Y2g2TXVtQTM1dUhvdVFCNW5hRXdrbWUzaVNBamZsK2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjQ5MDc2CWZpbGU6Q29yZWxlbnMgRGVza3RvcCBBSV8yLjMwLjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMzAuOApBWk1DbnFIYU4xVGUvMVNRK0ExNW5uSUEvWXo4YmFHbjBwZThpQVJqSXFOTlBzMVY5RDdOT3BrNXF5SUw4MkZ1QmV1Q25oN3RIVjFsei8xdWoxMTFEdz09Cg==",
-      "url": "https://api.github.com/repos/Ritaj-LLC/corelens-desktop-ai-installers/releases/assets/904243355"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWXh1NWl1akZnS3hEK0VpQWJwY3BnUVRrSThQMEpOWGxwdktZQmxBeU50QWhyaTF1dWZGWnIrdStTRDN5eERTc2tvTzZIY0NjNU40T1pPWnFZL0dFS0JDUE5Na0JvVndjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODY1Nzg5CWZpbGU6Q29yZWxlbnMgRGVza3RvcCBBSV8yLjMwLjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMzAuOQo0OUtPbGZUMk1JaFFQWTJqS0V4U2s5L2lhTUhPY1E3aW5SZ2h3RGtIRHAvUmtLdG0vM3NncHRTcm1yVUV3bzRpeXJab1k0UVVBQWYwRVhMdE1mRTNCdz09Cg==",
+      "url": "https://api.github.com/repos/Ritaj-LLC/corelens-desktop-ai-installers/releases/assets/916619411"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWXh1NWl1akZnSzNabnlkWkpLNlQ1ejJNZWVWeWxMeDZOSytZelovVEIwNERRZDNnRmtDejZFNTlBZVlWeEFzNC9YRFhabWxUUzdHaHBxT2F1bDlwZ3NlNElxTWsvN1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjUwOTM4CWZpbGU6Q29yZWxlbnMgRGVza3RvcCBBSS5hcHAudGFyLmd6CXZlcnNpb246Mi4zMC44CkYrUTdtc0RwWjJYSFRvRURRT1VqdTFwOGRFNUQ5SGJpVjBCWmtuNG0xRm5JQUllTExpV0x3SFB6VUdRNHc0MTNUNm9oTmJGQkR1b2RFcXh3cG5pQ0RnPT0K",
-      "url": "https://api.github.com/repos/Ritaj-LLC/corelens-desktop-ai-installers/releases/assets/904243492"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWXh1NWl1akZnSzl5VlJPNElYY2NGTVFCeGc3MGJXcHZqMStURGw1dDZTRUx6MGdQd1FPM3VPTmZ0ZDJHS05JbDRrSzU2VnZUa1Y2c3FWV3VqRlMySUZiNHlqSTZSOHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODY4MTg5CWZpbGU6Q29yZWxlbnMgRGVza3RvcCBBSS5hcHAudGFyLmd6CXZlcnNpb246Mi4zMC45CmhiSlZJczlUOUY4bm0wanl2QW1qK3crbllBanliL09NdmRaK0l1U2ZhcmtxUHVnMnRNZkRUaDFqblFISDBRM0VPUnFHSXBTTGprZW1GTStYOEg5VUNBPT0K",
+      "url": "https://api.github.com/repos/Ritaj-LLC/corelens-desktop-ai-installers/releases/assets/916619754"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWXh1NWl1akZnSzNabnlkWkpLNlQ1ejJNZWVWeWxMeDZOSytZelovVEIwNERRZDNnRmtDejZFNTlBZVlWeEFzNC9YRFhabWxUUzdHaHBxT2F1bDlwZ3NlNElxTWsvN1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjUwOTM4CWZpbGU6Q29yZWxlbnMgRGVza3RvcCBBSS5hcHAudGFyLmd6CXZlcnNpb246Mi4zMC44CkYrUTdtc0RwWjJYSFRvRURRT1VqdTFwOGRFNUQ5SGJpVjBCWmtuNG0xRm5JQUllTExpV0x3SFB6VUdRNHc0MTNUNm9oTmJGQkR1b2RFcXh3cG5pQ0RnPT0K",
-      "url": "https://api.github.com/repos/Ritaj-LLC/corelens-desktop-ai-installers/releases/assets/904243492"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWXh1NWl1akZnSzl5VlJPNElYY2NGTVFCeGc3MGJXcHZqMStURGw1dDZTRUx6MGdQd1FPM3VPTmZ0ZDJHS05JbDRrSzU2VnZUa1Y2c3FWV3VqRlMySUZiNHlqSTZSOHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODY4MTg5CWZpbGU6Q29yZWxlbnMgRGVza3RvcCBBSS5hcHAudGFyLmd6CXZlcnNpb246Mi4zMC45CmhiSlZJczlUOUY4bm0wanl2QW1qK3crbllBanliL09NdmRaK0l1U2ZhcmtxUHVnMnRNZkRUaDFqblFISDBRM0VPUnFHSXBTTGprZW1GTStYOEg5VUNBPT0K",
+      "url": "https://api.github.com/repos/Ritaj-LLC/corelens-desktop-ai-installers/releases/assets/916619754"
     }
   }
 }
