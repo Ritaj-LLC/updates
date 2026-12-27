@@ -1,0 +1,19 @@
+{
+  "version": "2.32.2",
+  "notes": "Ask AI runs the diagnostic commands it was refused, and two faults on the\ndiagram are put right.\n\n**Fixed**\n- **Find a device can always be closed.** The box has a close button, and it\n  also closes on Esc wherever the keyboard is and on a click outside it.\n  Before, Esc worked only while the cursor was in the box.\n- **Fit page to content fits the page and shows it.** The page becomes the\n  size of the devices on it plus a margin, also when a paper size was set,\n  and the view then goes to it. Devices hidden on the page no longer count.\n- **Ask AI is no longer refused diagnostic commands.** It was held to twelve\n  FortiGate diagnose commands and, on most other platforms, to show and ping.\n  It now runs the diagnose commands that only read (`diagnose sys top`,\n  `diagnose sys top-mem`, the crash log), short packet captures of headers,\n  route and policy tests on PAN-OS, `packet-tracer` on an ASA, and `dir` on\n  Cisco and Arista. A configuration change still waits for your approval.\n- **VPN session keys in a FortiGate's IKE gateway list are removed** before\n  the output is kept or sent to an AI provider.\n\n**Known**\n- Ask AI does not send commands that act on a device without configuring it,\n  such as clear, debug and reload. It says what to type.\n- The new diagnostic commands were tested against simulated devices.\n",
+  "pub_date": "2026-12-27T07:22:56Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWXh1NWl1akZnS3pUUmx4aElxdTlMdHRKMTkzZlJxYVdmUFY0ditTR1lZOFVjVS9NN1FFSmhyS1l1T0NLYWlkRnBNWE4zdTFWVmZ0UENVbHQyMG0wZXI2bnNFb3hiVXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzUyNzE3CWZpbGU6Q29yZWxlbnMgRGVza3RvcCBBSV8yLjMyLjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMzIuMgphOTVOYndVWlFpK1hzNE1YQllzSmlsVjRJck1YV1gzeXpSK2tCVksrREVoQVdVbmxjZFFYRFFFZVBhelhzWkI1SG9hQ0RCWFpSRWNLUHRjbFg2SHBEUT09Cg==",
+      "url": "https://api.github.com/repos/Ritaj-LLC/corelens-desktop-ai-installers/releases/assets/950922276"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWXh1NWl1akZnS3g2U1Ntd0lHajk4dm00Q2JIRnhPOTlneUFVZksvVGZPbmxuTzFjM1Q3d1BuMXF1ZnJpR3lBVEdYbVBLTUtNU2hsMWZvaWkzUXdNM0F1Zm5LWHRvcGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzU2MTE0CWZpbGU6Q29yZWxlbnMgRGVza3RvcCBBSS5hcHAudGFyLmd6CXZlcnNpb246Mi4zMi4yCnNUbnJMWUpiTU9EOVhyZWpNSnk0QUlsMlkxTkkvc3dQcW00Mk1qUjNTdlJ2ZjNOdnVnTlNOemt1TmFEVHo3MnZua2NLT05TRlppODBsMUx3cTFjQ0NBPT0K",
+      "url": "https://api.github.com/repos/Ritaj-LLC/corelens-desktop-ai-installers/releases/assets/950923057"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWXh1NWl1akZnS3g2U1Ntd0lHajk4dm00Q2JIRnhPOTlneUFVZksvVGZPbmxuTzFjM1Q3d1BuMXF1ZnJpR3lBVEdYbVBLTUtNU2hsMWZvaWkzUXdNM0F1Zm5LWHRvcGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzU2MTE0CWZpbGU6Q29yZWxlbnMgRGVza3RvcCBBSS5hcHAudGFyLmd6CXZlcnNpb246Mi4zMi4yCnNUbnJMWUpiTU9EOVhyZWpNSnk0QUlsMlkxTkkvc3dQcW00Mk1qUjNTdlJ2ZjNOdnVnTlNOemt1TmFEVHo3MnZua2NLT05TRlppODBsMUx3cTFjQ0NBPT0K",
+      "url": "https://api.github.com/repos/Ritaj-LLC/corelens-desktop-ai-installers/releases/assets/950923057"
+    }
+  }
+}
