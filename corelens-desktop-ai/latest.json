@@ -1,19 +1,19 @@
 {
-  "version": "2.33.0",
-  "notes": "Ask AI can clear, debug and reload, once you approve the exact command.\n\n**Added**\n- **A command that acts on a device waits for your approval.** Ask AI can\n  propose commands that act without configuring anything, such as `clear`,\n  `debug`, `reload` or killing a process. The approval dialog shows the\n  device and the exact commands, and nothing is sent until you approve. One\n  that can restart, erase or interrupt the device also needs its name typed.\n  Assistants connected through MCP can propose them too, with the same\n  approval.\n- **Debugging is turned off again.** When Corelens turned it on and the\n  session drops, it signs in again to turn it off, or says that debugging\n  may still be on.\n\n**Fixed**\n- **VPN keys in a FortiGate's IKE debug output are removed** before the\n  output is kept or sent to an AI provider.\n\n**Known**\n- A command cannot be taken back once it is sent. Corelens answers yes where\n  the device asks to confirm an approved command, and no where it asks to\n  save the configuration first.\n- Configuration, shells and sessions to another device are refused as\n  commands. Configuration keeps its own approval.\n- These commands were tested against simulated devices.\n",
-  "pub_date": "2026-12-27T11:10:02Z",
+  "version": "2.33.1",
+  "notes": "Diagnose network reads a Palo Alto firewall's routes correctly.\n\n**Fixed**\n- **A discard route on a Palo Alto firewall is reported.** Diagnose network\n  now says when the firewall's route to the destination throws the traffic\n  away.\n- **A directly connected network on a Palo Alto firewall is read as a\n  route.** Diagnose network took it for no route at all.\n\n**Known**\n- The route answers were read from a firewall running PAN-OS 10.2. Other\n  versions were not tried.\n",
+  "pub_date": "2026-12-28T18:36:51Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWXh1NWl1akZnSzllRGVvV0FaZmhYU3lUY0MvZ2dqSDlsWWEyb3o4bE1HZmJHalRHaXIxM0IvaHFCQ0l6RUVzRkQxL3A3Y29abkhkVVRXRDArWGc4SnFFdXVmUW1Ib3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzY2NzM2CWZpbGU6Q29yZWxlbnMgRGVza3RvcCBBSV8yLjMzLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMzMuMApUTEVJNFNoSkN1cnJORUVmSUthMm9iajhmQUNPWFUxM2VsVE84VG9rZ0pEN3d4aTMzOFAzRFA5U2JHaEVZQldSdGZsVnM0b3lIZmtlKzc5b3I3cU5Cdz09Cg==",
-      "url": "https://api.github.com/repos/Ritaj-LLC/corelens-desktop-ai-installers/releases/assets/951813274"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWXh1NWl1akZnSzd1UUlYQ1luUit6dFphNVc3UzVobk85ZmFmWmR5OUJ3aTlHalgvNnFBQ3Y2cFlUZi9WWER3YlQwampNOWJ2TGJhU1Z0ZDdMcndrTkRTT01rS1lEV2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDc4NDc1CWZpbGU6Q29yZWxlbnMgRGVza3RvcCBBSV8yLjMzLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMzMuMQpObTk0TVNWS201YWlDWmN1Y05OZVBTL0N6T0p5Skp0d0pqNTZxT2dkSXBCMzFRMDZJLzZaUnU4SklzcEttdm9RT0Zub2UzU0tha09rcHhmN002NnNCUT09Cg==",
+      "url": "https://api.github.com/repos/Ritaj-LLC/corelens-desktop-ai-installers/releases/assets/960243335"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWXh1NWl1akZnS3pZMHpTMTF1RHU4d3dEbTB6NUFveWRKMmx2eGZzdW4yUEllMnlIOFJWKzJGa3FQNnF0K1JGaVBhT0tVdGhqQ0FBTWZXM2Y2bnQ4MXNxOGIvTGd0R2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzY5NzE0CWZpbGU6Q29yZWxlbnMgRGVza3RvcCBBSS5hcHAudGFyLmd6CXZlcnNpb246Mi4zMy4wCkFjVzQ4bFRNS3ZvOTlqR0RuRGVRQTNqcjdYOUEvTi84Q0dUVHd2UUptVjF5clpkNmtqc2RZbE45RDRHSVh3bGcxWUZ0SHkwMGE4R2E5eWFicHhDRENBPT0K",
-      "url": "https://api.github.com/repos/Ritaj-LLC/corelens-desktop-ai-installers/releases/assets/951814642"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWXh1NWl1akZnSzVtZmFkRDl1dnZWUHpvWFV6THFiZDhaRjU1a1hmWGlyeFd0Z0N3RlBPcXUyVEt1UnkyUFlmMWJQeGxPTkVsZTZiMzZrTjVYc1lteGplYzBTZnVFd0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDgyOTIzCWZpbGU6Q29yZWxlbnMgRGVza3RvcCBBSS5hcHAudGFyLmd6CXZlcnNpb246Mi4zMy4xCjIwUDJKSDh4RHgvaWd5VmVCeG1CRVlHbWZQaG5ublVHY1NXZC9mOE9DV1labEFGSGxJdmw5WFJxOXVGZGpFZWEyVytTamozbmh6QTczdE51ZHgxRkRRPT0K",
+      "url": "https://api.github.com/repos/Ritaj-LLC/corelens-desktop-ai-installers/releases/assets/960244566"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWXh1NWl1akZnS3pZMHpTMTF1RHU4d3dEbTB6NUFveWRKMmx2eGZzdW4yUEllMnlIOFJWKzJGa3FQNnF0K1JGaVBhT0tVdGhqQ0FBTWZXM2Y2bnQ4MXNxOGIvTGd0R2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzY5NzE0CWZpbGU6Q29yZWxlbnMgRGVza3RvcCBBSS5hcHAudGFyLmd6CXZlcnNpb246Mi4zMy4wCkFjVzQ4bFRNS3ZvOTlqR0RuRGVRQTNqcjdYOUEvTi84Q0dUVHd2UUptVjF5clpkNmtqc2RZbE45RDRHSVh3bGcxWUZ0SHkwMGE4R2E5eWFicHhDRENBPT0K",
-      "url": "https://api.github.com/repos/Ritaj-LLC/corelens-desktop-ai-installers/releases/assets/951814642"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWXh1NWl1akZnSzVtZmFkRDl1dnZWUHpvWFV6THFiZDhaRjU1a1hmWGlyeFd0Z0N3RlBPcXUyVEt1UnkyUFlmMWJQeGxPTkVsZTZiMzZrTjVYc1lteGplYzBTZnVFd0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDgyOTIzCWZpbGU6Q29yZWxlbnMgRGVza3RvcCBBSS5hcHAudGFyLmd6CXZlcnNpb246Mi4zMy4xCjIwUDJKSDh4RHgvaWd5VmVCeG1CRVlHbWZQaG5ublVHY1NXZC9mOE9DV1labEFGSGxJdmw5WFJxOXVGZGpFZWEyVytTamozbmh6QTczdE51ZHgxRkRRPT0K",
+      "url": "https://api.github.com/repos/Ritaj-LLC/corelens-desktop-ai-installers/releases/assets/960244566"
     }
   }
 }
